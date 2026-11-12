@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Nikola Radošević — Portfolio</title>
+	<meta name="description" content="Nikola Radošević — diplomirani inženjer informacionih tehnologija, web developer iz Beograda.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+
+	<!-- ----------------------------------------------------------------------------------------------------- -->
+	<!-- NAVIGACIJA -->
+
+	<header class="header">
+		<ul class="nav" id="nav">
+			<div class="logo">
+				<a href="#pocetna">NR<span class="tacka">.</span></a>
+			</div>
+
+			<button class="meni-dugme" id="meniDugme" onclick="otvoriMeni()" aria-label="Otvori meni">
+				<span></span><span></span><span></span>
+			</button>
+
+			<li><a href="#o-meni" onclick="zatvoriMeni()">O meni</a></li>
+			<li><a href="#vestine" onclick="zatvoriMeni()">Veštine</a></li>
+			<li><a href="#projekti" onclick="zatvoriMeni()">Projekti</a></li>
+			<li><a href="#obrazovanje" onclick="zatvoriMeni()">Obrazovanje</a></li>
+			<li><a href="#kontakt" class="nav-cta" onclick="zatvoriMeni()">Kontakt</a></li>
+		</ul>
+	</header>
+
+	<!-- ----------------------------------------------------------------------------------------------------- -->
+	<!-- BANNER / POCETNA -->
+
+	<section class="banner" id="pocetna">
+		<div class="banner-sadrzaj">
+			<p class="banner-oznaka"><span class="status"></span> Beograd · otvoren za saradnju</p>
+			<h1 class="banner-naslov">
+				Zdravo, ja sam<br>
+				<span class="ime">Nikola Radošević</span>
+			</h1>
+			<p class="banner-tekst" id="uloga">Web developer</p>
+			<div class="banner-dugmad">
+				<a href="#projekti" class="dugme dugme-primarno">Pogledaj projekte</a>
+				<a href="#kontakt" class="dugme dugme-sekundarno">Kontaktiraj me</a>
+			</div>
+		</div>
+
+		<div class="banner-kod" aria-hidden="true">
+			<div class="kod-traka"><i></i><i></i><i></i><span>nikola.js</span></div>
+<pre><span class="k">const</span> nikola = {
+  zvanje: <span class="s">"Dipl. inž. IT"</span>,
+  grad: <span class="s">"Beograd"</span>,
+  stek: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JS"</span>,
+         <span class="s">"PHP"</span>, <span class="s">"MySQL"</span>],
+  uci: <span class="s">"Python &amp; ML"</span>,
+  slobodan: <span class="b">true</span>
+};</pre>
+		</div>
+	</section>
+
+	<!-- ----------------------------------------------------------------------------------------------------- -->
+	<!-- O MENI -->
+
+	<section class="sekcija svetla" id="o-meni">
+		<div class="omotac">
+			<div class="heading"><span class="broj">01</span> O meni</div>
+
+			<div class="o-meni">
+				<div class="o-meni-tekst">
+					<p class="uvod">Diplomirani inženjer informacionih tehnologija sa Univerziteta Singidunum,
+						trenutno na master studijama <strong>Savremene informacione tehnologije</strong>.</p>
+					<p>Pravim web aplikacije od baze do interfejsa — HTML, CSS i JavaScript na frontendu, PHP i MySQL na
+						backendu. Diplomski rad sam posvetio problemu koji svaki Beograđanin zna: parkiranju. Iz toga je
+						nastala full-stack web aplikacija, a sada i mobilna aplikacija ParkirajSe.</p>
+					<p>Na masteru idem korak dalje: predviđanje zauzetosti parking mesta primenom metoda mašinskog
+						učenja. Paralelno učim Python i rad sa podacima.</p>
+				</div>
+
+				<div class="statistika">
+					<div class="stat">
+						<div class="stat-broj" data-cilj="4">0</div>
+						<div class="stat-opis">godine studija IT-a</div>
+					</div>
+					<div class="stat">
+						<div class="stat-broj" data-cilj="5">0</div>
+						<div class="stat-opis">tehnologija u steku</div>
+					</div>
+					<div class="stat">
+						<div class="stat-broj" data-cilj="2">0</div>
+						<div class="stat-opis">aplikacije za parkiranje</div>
+					</div>
+					<div class="stat">
+						<div class="stat-broj stat-tekst">C1</div>
+						<div class="stat-opis">engleski jezik</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ----------------------------------------------------------------------------------------------------- -->
+	<!-- VESTINE -->
+
+	<section class="sekcija tamna" id="vestine">
+		<div class="omotac">
+			<div class="heading"><span class="broj">02</span> Veštine</div>
+
+			<div class="vestine">
+				<div class="vestina-kartica">
+					<h3>Frontend</h3>
+					<ul class="tagovi">
+						<li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive dizajn</li><li>Figma / UX-UI</li>
+					</ul>
+				</div>
+				<div class="vestina-kartica">
+					<h3>Backend &amp; baze</h3>
+					<ul class="tagovi">
+						<li>PHP</li><li>MySQL</li><li>SQL</li><li>ER modelovanje</li><li>WordPress / CMS</li>
+					</ul>
+				</div>
+				<div class="vestina-kartica">
+					<h3>Podaci &amp; AI</h3>
+					<ul class="tagovi">
+						<li>Python</li><li>Java</li><li>Rad sa skupovima podataka</li><li>Osnove ML-a</li>
+					</ul>
+				</div>
+				<div class="vestina-kartica">
+					<h3>Alati &amp; ostalo</h3>
+					<ul class="tagovi">
+						<li>Git / GitHub</li><li>Upravljanje projektima</li><li>Timski rad</li><li>Engleski C1</li><li>Italijanski A2</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ----------------------------------------------------------------------------------------------------- -->
+	<!-- PROJEKTI -->
+
+	<section class="sekcija svetla" id="projekti">
+		<div class="omotac">
+			<div class="heading"><span class="broj">03</span> Projekti</div>
+
+			<div class="filteri">
+				<button class="filter aktivan" onclick="filtriraj('sve', this)">Sve</button>
+				<button class="filter" onclick="filtriraj('web', this)">Web</button>
+				<button class="filter" onclick="filtriraj('mobilno', this)">Mobilno</button>
+				<button class="filter" onclick="filtriraj('dizajn', this)">Dizajn</button>
+			</div>
+
+			<div class="servis" id="listaProjekata">
+
+				<article class="servis1 istaknut" data-kategorija="web">
+					<div class="projekat-vrh">
+						<span class="projekat-oznaka">Diplomski rad</span>
+						<span class="projekat-godina">2026</span>
+					</div>
+					<h2>Web aplikacija za optimizaciju parkiranja u Beogradu</h2>
+					<p>Full-stack aplikacija koja pomaže vozačima da brže pronađu slobodno parking mesto. Obuhvata analizu
+						zahteva, ER model baze, use-case dijagrame, UI makete i SWOT evaluaciju, uz anketu korisnika od 15
+						pitanja.</p>
+					<ul class="tagovi mali">
+						<li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li>
+					</ul>
+				</article>
+
+				<article class="servis1" data-kategorija="mobilno">
+					<div class="projekat-vrh">
+						<span class="projekat-oznaka">U razvoju</span>
+						<span class="projekat-godina">2026</span>
+					</div>
+					<h2>ParkirajSe</h2>
+					<p>Mobilna aplikacija za efikasnije parkiranje u gradovima — nastavak diplomskog rada, sa fokusom na
+						jednostavno iskustvo vozača u pokretu.</p>
+					<ul class="tagovi mali">
+						<li>Mobilna app</li><li>UX</li>
+					</ul>
+				</article>
+
+				<article class="servis1" data-kategorija="dizajn">
+					<div class="projekat-vrh">
+						<span class="projekat-oznaka">DataArt praksa</span>
+						<span class="projekat-godina">Sertifikat</span>
+					</div>
+					<h2>Demo aplikacija &amp; UI u Figmi</h2>
+					<p>Serija radionica (Java, AI, razvoj softvera, web dizajn, UX/UI, upravljanje projektima). Timski rad
+						na demo aplikaciji i dizajnu interfejsa.</p>
+					<ul class="tagovi mali">
+						<li>Figma</li><li>UX/UI</li><li>Timski rad</li>
+					</ul>
+				</article>
+
+				<article class="servis1" data-kategorija="web">
+					<div class="projekat-vrh">
+						<span class="projekat-oznaka">Lični projekti</span>
+						<span class="projekat-godina">2022–2026</span>
+					</div>
+					<h2>Web stranice</h2>
+					<p>Responzivne prezentacione stranice rađene u čistom HTML-u, CSS-u i JavaScriptu, uključujući obradu
+						formi u PHP-u i validaciju unosa regularnim izrazima.</p>
+					<ul class="tagovi mali">
+						<li>HTML</li><li>CSS</li><li>JS</li><li>PHP</li>
+					</ul>
+				</article>
+
+				<article class="servis1" data-kategorija="web">
+					<div class="projekat-vrh">
+						<span class="projekat-oznaka">Master rad</span>
+						<span class="projekat-godina">u toku</span>
+					</div>
+					<h2>Predviđanje zauzetosti parking mesta (ML)</h2>
+					<p>Uporedna analiza modela mašinskog učenja za predviđanje zauzetosti parkinga u Beogradu — prirodan
+						nastavak diplomskog rada.</p>
+					<ul class="tagovi mali">
+						<li>Python</li><li>Machine Learning</li><li>Podaci</li>
+					</ul>
+				</article>
+
+			</div>
+		</div>
+	</section>
+
+	<!-- ----------------------------------------------------------------------------------------------------- -->
+	<!-- OBRAZOVANJE -->
+
+	<section class="sekcija tamna" id="obrazovanje">
+		<div class="omotac">
+			<div class="heading"><span class="broj">04</span> Obrazovanje</div>
+
+			<div class="vremenska-linija">
+				<div class="stavka">
+					<div class="stavka-godina">2026 —</div>
+					<div class="stavka-sadrzaj">
+						<h3>Master akademske studije — Savremene informacione tehnologije</h3>
+						<p>Univerzitet Singidunum · 60 ESPB</p>
+					</div>
+				</div>
+				<div class="stavka">
+					<div class="stavka-godina">2022 — 2026</div>
+					<div class="stavka-sadrzaj">
+						<h3>Diplomirani inženjer informacionih tehnologija</h3>
+						<p>Univerzitet Singidunum, Fakultet za informatiku i računarstvo</p>
+					</div>
+				</div>
+				<div class="stavka">
+					<div class="stavka-godina">Praksa</div>
+					<div class="stavka-sadrzaj">
+						<h3>DataArt — radionice i praksa</h3>
+						<p>Java, veštačka inteligencija, razvoj softvera, UX/UI, upravljanje projektima</p>
+					</div>
+				</div>
+				<div class="stavka">
+					<div class="stavka-godina">2018 — 2022</div>
+					<div class="stavka-sadrzaj">
+						<h3>XII beogradska gimnazija</h3>
+						<p>Beograd</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ----------------------------------------------------------------------------------------------------- -->
+	<!-- KONTAKT -->
+
+	<section class="sekcija svetla" id="kontakt">
+		<div class="omotac kontakt">
+			<div class="kontakt-levo">
+				<div class="heading"><span class="broj">05</span> Kontakt</div>
+				<p class="uvod">Imaš projekat, praksu ili ideju? Piši mi — odgovaram brzo.</p>
+				<ul class="kontakt-linkovi">
+					<li><span>Email</span><a href="mailto:nikolaradosevic2@gmail.com">nikolaradosevic2@gmail.com</a></li>
+					<li><span>LinkedIn</span><a href="https://linkedin.com/in/radosevic-nikola" target="_blank">linkedin.com/in/radosevic-nikola</a></li>
+					<li><span>Lokacija</span><a>Beograd, Srbija</a></li>
+				</ul>
+			</div>
+
+			<!-- Forma salje poruke preko FormSubmit-a (radi na GitHub Pages, bez PHP-a).
+			     PHP verzija obrade je u kontakt.php — za lokalni server (XAMPP). -->
+			<form class="forma" id="forma" action="https://formsubmit.co/nikolaradosevic2@gmail.com" method="POST" onsubmit="return proveriFormu()">
+				<input type="hidden" name="_subject" value="Nova poruka sa portfolija">
+				<input type="hidden" name="_template" value="table">
+				<input type="text" name="_honey" class="skriveno" tabindex="-1" autocomplete="off">
+
+				<label for="ime">Ime i prezime</label>
+				<input type="text" id="ime" name="ime" placeholder="Petar Petrović">
+				<span class="greska" id="greskaIme"></span>
+
+				<label for="email">Email</label>
+				<input type="text" id="email" name="email" placeholder="petar@primer.com">
+				<span class="greska" id="greskaEmail"></span>
+
+				<label for="poruka">Poruka</label>
+				<textarea id="poruka" name="poruka" rows="5" placeholder="Zdravo Nikola, ..."></textarea>
+				<span class="greska" id="greskaPoruka"></span>
+
+				<button type="submit" class="dugme dugme-primarno">Pošalji poruku</button>
+				<p class="forma-status" id="formaStatus"></p>
+			</form>
+		</div>
+	</section>
+
+	<!-- ----------------------------------------------------------------------------------------------------- -->
+
+	<footer>
+		<p>© <span id="godina"></span> Nikola Radošević</p>
+		<a href="#pocetna" class="na-vrh">Na vrh ↑</a>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
