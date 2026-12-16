@@ -118,13 +118,7 @@ function proveriFormu() {
 		return false;
 	}
 
-	// FormSubmit (GitHub Pages): saljemo preko fetch-a, bez napustanja stranice
-	if (document.getElementById("forma").action.indexOf("formsubmit.co") !== -1) {
-		posaljiPoruku();
-		return false;
-	}
-
-	return true; // u suprotnom forma ide normalno na kontakt.php
+	return true; // forma se salje klasicno na adresu iz action-a
 }
 
 // ----------------------------------------------------------------------------------------------------
